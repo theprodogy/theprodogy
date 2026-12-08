@@ -21,7 +21,7 @@ I'm **revsies**, a server developer from Austria. I work on Minecraft Java netwo
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[BetterEnderchests](https://github.com/theprodogy/BetterEnderchests)** | Virtual Ender Chests with rank sizes, pages, sharing, team chests and backups. One jar for 1.21.11 to 26.3 | Java · Paper · Folia |
+| **[BetterEnderchests](https://github.com/theprodogy/BetterEnderchests)** | Virtual Ender Chests with rank sizes, pages, sharing, team chests and backups. One jar for 1.21.11 to 26.3. [Get it on Modrinth](https://modrinth.com/plugin/betterenderchests) | Java · Paper · Folia |
 | **[Hotbar Repeat Fix](https://github.com/theprodogy/hotbar-repeat-fix)** | Fabric mod that makes hotbar switches land on the next tick, with no backlog when you hold the keys | Java · Fabric |
 | **[FoliaShopkeepers](https://github.com/theprodogy/FoliaShopkeepers)** | Shopkeepers fork with Folia support and configurable NPC view distances | Java · Folia |
 | **[ElWice](https://github.com/theprodogy/ElWice)** | Liquid glass desktop for Windows 11 with a macOS-style dock, top bar and StandBy widgets | QML · Rust |
