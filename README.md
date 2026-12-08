@@ -14,7 +14,7 @@ I'm **revsies**, a server developer from Austria. I work on Minecraft Java netwo
 
 - Paper, Folia and Leaf plugins for Minecraft 1.21.11 and newer
 - Fabric client mods
-- Screenshare and desktop tools for Windows
+- Desktop and AI tooling for Windows
 - Discord bots and the small web apps around them
 
 ### Projects
@@ -24,9 +24,8 @@ I'm **revsies**, a server developer from Austria. I work on Minecraft Java netwo
 | **[BetterEnderchests](https://github.com/theprodogy/BetterEnderchests)** | Virtual Ender Chests with rank sizes, pages, sharing, team chests and backups. One jar for 1.21.11 to 26.3 | Java · Paper · Folia |
 | **[Hotbar Repeat Fix](https://github.com/theprodogy/hotbar-repeat-fix)** | Fabric mod that makes hotbar switches land on the next tick, with no backlog when you hold the keys | Java · Fabric |
 | **[FoliaShopkeepers](https://github.com/theprodogy/FoliaShopkeepers)** | Shopkeepers fork with Folia support and configurable NPC view distances | Java · Folia |
-| **[REVS SS TOOL](https://github.com/theprodogy/revs-ss-tool)** | Minecraft screenshare toolkit for Windows: live search, built-in scanners and a one-click tool launcher | PowerShell |
 | **[ElWice](https://github.com/theprodogy/ElWice)** | Liquid glass desktop for Windows 11 with a macOS-style dock, top bar and StandBy widgets | QML · Rust |
-| **[FileShare v2](https://github.com/theprodogy/FIleShare-v2)** | Real-time file sharing, built by PC optimizers for PC optimizers | JavaScript |
+| **[obsidian-windows](https://github.com/theprodogy/obsidian-windows)** | Windows fork of claude-obsidian: an AI second brain for Obsidian and Claude Code that reads, links and files your sources into one knowledge graph | Python |
 
 ### Tech I use
 
