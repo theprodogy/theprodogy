@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>winchxyz</title>
+<meta name="description" content="I build tools: tools for AI agents and X, plugins for Hermes Agent, and visual tools that run in your browser. 39 open-source projects, 585 stars on GitHub.">
+<link rel="canonical" href="https://winchxyz.github.io/">
+<link rel="icon" href="favicon.ico?v=2" sizes="32x32">
+<link rel="icon" href="assets/icon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png?v=2">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="winchxyz">
+<meta property="og:description" content="Tools for AI agents and X, plugins for Hermes Agent, and visual tools that run in your browser.">
+<meta property="og:url" content="https://winchxyz.github.io/">
+<meta property="og:image" content="https://winchxyz.github.io/assets/share.jpg?v=6">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta property="og:image:alt" content="winchxyz: I build tools. 20 tools and 19 games and experiments, 585 stars on GitHub.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@winchxyz">
+<meta name="twitter:title" content="winchxyz">
+<meta name="twitter:description" content="Tools for AI agents and X, plugins for Hermes Agent, and visual tools that run in your browser.">
+<meta name="twitter:image" content="https://winchxyz.github.io/assets/share.jpg?v=6">
+<link rel="preload" href="assets/fonts/inter.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<!-- the arrival animation starts hidden (site.css, html.js); ?card is a still picture, so not there.
+     If site.js never says ready, the page shows itself after 3 s anyway. -->
+<script>(function(d){if(new URLSearchParams(location.search).has('card'))return;d.classList.add('js');setTimeout(function(){d.classList.add('ready')},3000)})(document.documentElement)</script>
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <a class="mark" href="https://github.com/winchxyz">winchxyz</a>
+    <nav class="links" aria-label="Elsewhere">
+      <a href="https://github.com/winchxyz">GitHub</a>
+      <a href="https://x.com/winchxyz">X</a>
+      <a href="https://t.me/winchxyz">Telegram</a>
+    </nav>
+  </header>
+
+  <section class="intro">
+    <h1><b>I build tools.</b> Tools for AI agents and X, plugins for Hermes Agent, and visual tools that run in your browser.</h1>
+  </section>
+
+  <section class="widget hero" id="hero" aria-label="Everything I have built">
+    <div class="head">
+      <p class="title"><b class="big num" id="count">0</b><b class="big" id="unit"> projects</b><span class="of" id="of"></span></p>
+      <button class="rescan" id="rescan" type="button"><span class="ri"></span><span class="label">Rescan</span></button>
+    </div>
+    <p class="status" id="status" aria-live="polite">&nbsp;</p>
+    <a class="bar" id="bar" href="#hero" aria-label="Go to the project under the pointer"><canvas id="led" aria-hidden="true"></canvas></a>
+    <div class="legend" id="legend" role="list"></div>
+    <hr class="rule">
+    <div class="foot">
+      <p class="tip" id="tip"></p>
+      <button class="btn" id="act" type="button">Show tools only</button>
+    </div>
+  </section>
+
+  <div id="sortsent" aria-hidden="true"></div>
+  <div class="sortbar" id="sortbar">
+    <div class="seg" id="seg" role="radiogroup" aria-label="Sort projects by">
+      <span class="sl" aria-hidden="true">Sort by</span>
+      <button type="button" role="radio" aria-checked="true" data-v="category">Category</button>
+      <button type="button" role="radio" aria-checked="false" data-v="stars">Stars</button>
+      <button type="button" role="radio" aria-checked="false" data-v="language">Language</button>
+    </div>
+  </div>
+
+  <main id="groups"></main>
+  <noscript><p class="nojs">The list of projects needs JavaScript. Without it, every repo is on <a href="https://github.com/winchxyz?tab=repositories">github.com/winchxyz</a>.</p></noscript>
+
+  <footer class="end">
+    <span>winchxyz</span>
+    <a href="https://github.com/winchxyz">GitHub</a>
+    <a href="https://x.com/winchxyz">X</a>
+    <a href="https://t.me/winchxyz">Telegram</a>
+  </footer>
+</div>
+<script src="assets/winch.js"></script>
+<script src="assets/led.js"></script>
+<script src="assets/icons.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

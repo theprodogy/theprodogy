@@ -1,0 +1,21 @@
+{
+  "sections": {
+    "tools": [
+      [
+        "betterenderchests",
+        "instantsmelt"
+      ],
+      [
+        "hotbar-repeat-fix",
+        "foliashopkeepers"
+      ]
+    ],
+    "visual": [
+      [
+        "elwice",
+        "obsidian-windows",
+        "ttsbot"
+      ]
+    ]
+  }
+}

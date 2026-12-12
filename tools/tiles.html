@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>README pictures</title>
+<link rel="icon" href="data:,">
+<!-- The source of the README pictures in assets/d/. tools/render.mjs serves the folder that holds
+     this repo and winchxyz-site, so the cards use the site's own stylesheet, icons, data and
+     screenshots, and look exactly like the cards on winchxyz.github.io. -->
+<link rel="stylesheet" href="/tools/site/assets/site.css">
+<style>
+  html, body { margin: 0; background: transparent; }
+  #stage { display: inline-block; }
+
+  /* cards: the site's widgets, sized for two README columns. GitHub shows a column about 400px
+     wide, two thirds of this, so the type is set larger than on the site. The whole picture is
+     the link, so the buttons stay out; the language stays. A wide card puts its name across the
+     top, so long names are not cut, and drops its longer line. */
+  .wg { box-shadow: none; padding: 22px 24px; border-radius: 26px; }
+  .wg.W { width: 600px; height: 322px; grid-template-rows: auto minmax(0, 1fr); gap: 0 24px; }
+  .wg.W .wh { grid-column: 1 / -1; margin-bottom: 14px; }
+  .wg.W .ws { margin-top: 0; }
+  .wg.L { width: 600px; height: 664px; }
+  .wh { height: 32px; gap: 11px; }
+  .wh h3 { font-size: 26px; letter-spacing: -.02em; }
+  .wh .v { font-size: 20px; gap: 6px; }
+  .ws { margin-top: 8px; font-size: 20px; line-height: 27px; height: auto; -webkit-line-clamp: 3; color: #9a9aa0; }
+  .pv { margin-top: 18px; border-radius: 14px; }
+  .wg.L .pv { aspect-ratio: 16 / 10; }
+  .wg.L .wd { margin-top: 20px; font-size: 21px; line-height: 1.45; -webkit-line-clamp: 3; }
+  .lang { font-size: 18px; gap: 9px; }
+  .lang i { width: 11px; height: 11px; }
+  .wm { padding-top: 14px; }
+  .wf { min-height: 0; padding-top: 14px; }
+  .flow ol { gap: 9px; }
+  .flow li { height: 40px; font-size: 17px; gap: 10px; }
+
+  /* games: the site's small game tile on its dark widget */
+  .gt { width: 300px; padding: 12px 12px 14px; border-radius: 20px; background: var(--card); color: var(--t1); }
+  .gt .gm b { margin-top: 11px; font-size: 17px; }
+  .gt .gm b .v { font-size: 14.5px; }
+  .gt .gm > span:last-child { margin-top: 3px; font-size: 14.5px; line-height: 1.35; height: 39px; overflow: hidden; }
+
+  /* the headline and the section headers sit on the README's own page, light or dark */
+  .head, .sh { width: 900px; color: var(--ink); }
+  .head h1 { margin: 0; font-size: 46px; line-height: 1.08; font-weight: 600; letter-spacing: -.034em; color: #86868b; text-wrap: balance; }
+  .head h1 b { color: var(--ink); font-weight: inherit; }
+  .sh .gh { margin: 0; padding: 6px 0; }
+  .dark .head h1 { color: #8d96a0; }
+  .dark .head h1 b, .dark .sh .gh h2 { color: #f0f6fc; }
+  .dark .sh .gh p { color: #9198a1; }
+  .dark .sh .gh h2 .n { color: #656c76; }
+</style>
+<script src="/tools/site/assets/winch.js"></script>
+<script src="/tools/site/assets/icons.js"></script>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+(() => {
+  const W = window.WINCH, ICON = window.ICON, SITE = '/tools/site/';
+  const stage = document.getElementById('stage');
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const hex = c => ICON.COLORS[c] || c;
+  const kindIcon = (s, size = 20) => ICON.cat(s.icon, s.color, size);
+  const LANG = { JavaScript: 'yellow', HTML: 'orange', Python: 'blue', TypeScript: 'cyan', CSS: 'purple', Shell: 'green', PowerShell: 'magenta', Java: 'orange', Rust: 'red', QML: 'green' };
+  const langColor = l => LANG[l] || 'grey';
+  const BYID = {};
+  W.sections.forEach(s => s.items.forEach(it => { BYID[it.id] = Object.assign({}, it, { kind: s }); }));
+
+  /* the same markup as card() and preview() in winchxyz-site/assets/site.js */
+  function preview(it) {
+    if (it.img) return `<figure class="pv"><img src="${SITE + it.img}" alt=""></figure>`;
+    if (it.flow) return `<figure class="pv flow"><ol>${it.flow.map(([b, t]) => `<li><b>${esc(b)}</b> ${esc(t)}</li>`).join('')}</ol></figure>`;
+    return `<figure class="pv none">${kindIcon(it.kind, 34)}</figure>`;
+  }
+  function card(it, size) {
+    const s = it.kind;
+    const head = `<header class="wh">${kindIcon(s, 26)}<h3>${esc(it.name)}</h3>${it.stars ? `<span class="v">${ICON.star(16)}${it.stars}</span>` : ''}</header>`;
+    const ws = `<p class="ws">${esc(it.short)}</p>`;
+    const wd = `<p class="wd">${esc(it.line)}</p>`;
+    const lang = `<span class="lang">${it.lang ? `<i style="background:${hex(langColor(it.lang))}"></i>${esc(it.lang)}` : ''}</span>`;
+    const inner = size === 'W'
+      ? `${head}<div class="wl">${ws}<p class="wm">${lang}</p></div>${preview(it)}`
+      : `${head}${ws}${preview(it)}${wd}<footer class="wf">${lang}</footer>`;
+    return `<article class="wg ${size}" style="--kind:${hex(s.color)}">${inner}</article>`;
+  }
+  function gameTile(it) {
+    return `<div class="gt"><span class="gm" style="--kind:${hex(it.kind.color)}"><span class="th"><img src="${SITE + it.img}" alt=""></span>`
+      + `<b><span class="nm">${esc(it.name)}</span>${it.stars ? `<span class="v">${ICON.star(10)}${it.stars}</span>` : ''}</b><span>${esc(it.short)}</span></span></div>`;
+  }
+  function header(s, n) {
+    return `<div class="sh"><div class="gh"><h2>${kindIcon(s, 22)}${esc(s.title)}<span class="n">${n}</span></h2><p>${esc(s.line)}</p></div></div>`;
+  }
+
+  /* render(spec) draws one picture into #stage and resolves once its images are decoded */
+  window.render = async spec => {
+    document.documentElement.classList.toggle('dark', spec.theme === 'dark');
+    if (spec.kind === 'head') stage.innerHTML = `<div class="head"><h1><b>${esc(W.line.split('. ')[0])}.</b> ${esc(W.line.split('. ').slice(1).join('. '))}</h1></div>`;
+    if (spec.kind === 'section') {
+      const s = W.sections.find(x => x.id === spec.id);
+      const also = spec.id === 'games' ? (W.sections.find(x => x.id === 'also') || { items: [] }).items.length : 0;
+      stage.innerHTML = header(s, s.items.length + also);
+    }
+    if (spec.kind === 'card') stage.innerHTML = card(BYID[spec.id], spec.size);
+    if (spec.kind === 'game') stage.innerHTML = gameTile(BYID[spec.id]);
+    await Promise.all([...stage.querySelectorAll('img')].map(i => i.decode().catch(() => { throw new Error(`picture failed: ${i.src}`); })));
+    return true;
+  };
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { window.__ready = true; });
+})();
+</script>
+</body>
+</html>

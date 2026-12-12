@@ -1,46 +1,31 @@
-<div align="center">
+<a href="https://revsies.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d/head-dark.webp"><img src="assets/d/head-light.webp" alt="I run Minecraft servers. Plugins and tuning for FFA and SMP networks, plus Fabric mods, Windows tools and Discord bots." width="100%"></picture></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&pause=1200&color=A855F7&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+revsies;Minecraft+server+developer;Plugin+%26+mod+developer;Based+in+Austria" alt="Hey, I'm revsies" />
+<p><a href="https://revsies.dev/">revsies.dev</a> &nbsp;·&nbsp; <a href="https://modrinth.com/plugin/betterenderchests">Modrinth</a> &nbsp;·&nbsp; <a href="https://github.com/theprodogy?tab=repositories">All repositories</a></p>
 
-[![Website](https://img.shields.io/badge/revsies.dev-A855F7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://revsies.dev)
-![Location](https://img.shields.io/badge/Austria-1F2937?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Profile views](https://komarev.com/ghpvc/?username=theprodogy&style=for-the-badge&color=A855F7&label=views)
+<a href="https://revsies.dev/"><img src="assets/d/hero.webp" alt="Minecraft 4, Desktop and bots 3. 7 stars on GitHub." width="100%"></a>
 
-</div>
+<br>
 
-### About me
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/d/s-tools-dark.webp"><img src="assets/d/s-tools-light.webp" alt="Minecraft. Plugins and mods for Paper, Folia, Leaf and Fabric." width="100%"></picture>
 
-I'm **revsies**, a server developer from Austria. I work on Minecraft Java networks, mostly FFA/KitPvP and SMP: custom plugins, performance tuning and the configs that keep them running. On the side I make Fabric mods, Windows tools and Discord bots.
+<table>
+<tr><td width="50%" valign="top"><a href="https://github.com/theprodogy/BetterEnderchests"><img src="assets/d/betterenderchests.webp" alt="BetterEnderchests, 1 stars: Ender Chests with rank sizes, pages, sharing, team chests and backups." width="100%"></a></td><td width="50%" valign="top"><a href="https://github.com/theprodogy/InstantSmelt"><img src="assets/d/instantsmelt.webp" alt="InstantSmelt, 1 stars: Instant smelting for furnaces, smokers and blast furnaces. Everything else stays vanilla." width="100%"></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/theprodogy/hotbar-repeat-fix"><img src="assets/d/hotbar-repeat-fix.webp" alt="Hotbar Repeat Fix: A Fabric mod that removes the backlog when you hold hotbar keys." width="100%"></a></td><td width="50%" valign="top"><a href="https://github.com/theprodogy/FoliaShopkeepers"><img src="assets/d/foliashopkeepers.webp" alt="FoliaShopkeepers, 2 stars: A Shopkeepers fork with Folia support and NPC view distances." width="100%"></a></td></tr>
+</table>
 
-- Paper, Folia and Leaf plugins for Minecraft 1.21.11 and newer
-- Fabric client mods
-- Desktop and AI tooling for Windows
-- Discord bots and the small web apps around them
+<sub>Code: <a href="https://github.com/theprodogy/BetterEnderchests">BetterEnderchests</a> &nbsp;·&nbsp; <a href="https://github.com/theprodogy/InstantSmelt">InstantSmelt</a> &nbsp;·&nbsp; <a href="https://github.com/theprodogy/hotbar-repeat-fix">Hotbar Repeat Fix</a> &nbsp;·&nbsp; <a href="https://github.com/theprodogy/FoliaShopkeepers">FoliaShopkeepers</a></sub>
 
-### Projects
+<br>
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[BetterEnderchests](https://github.com/theprodogy/BetterEnderchests)** | Virtual Ender Chests with rank sizes, pages, sharing, team chests and backups. One jar for 1.21.11 to 26.3. [Get it on Modrinth](https://modrinth.com/plugin/betterenderchests) | Java · Paper · Folia |
-| **[Hotbar Repeat Fix](https://github.com/theprodogy/hotbar-repeat-fix)** | Fabric mod that makes hotbar switches land on the next tick, with no backlog when you hold the keys | Java · Fabric |
-| **[FoliaShopkeepers](https://github.com/theprodogy/FoliaShopkeepers)** | Shopkeepers fork with Folia support and configurable NPC view distances | Java · Folia |
-| **[ElWice](https://github.com/theprodogy/ElWice)** | Liquid glass desktop for Windows 11 with a macOS-style dock, top bar and StandBy widgets | QML · Rust |
-| **[obsidian-windows](https://github.com/theprodogy/obsidian-windows)** | Windows fork of claude-obsidian: an AI second brain for Obsidian and Claude Code that reads, links and files your sources into one knowledge graph | Python |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/d/s-visual-dark.webp"><img src="assets/d/s-visual-light.webp" alt="Desktop and bots. Things for Windows and for Discord." width="100%"></picture>
 
-### Tech I use
+<table>
+<tr><td width="50%" rowspan="2" valign="top"><a href="https://github.com/theprodogy/ElWice"><img src="assets/d/elwice.webp" alt="ElWice, 2 stars: A forked Linux shell, rewritten in Rust for Windows: dock, top bar and StandBy widgets." width="100%"></a></td><td width="50%" valign="top"><a href="https://github.com/theprodogy/obsidian-windows"><img src="assets/d/obsidian-windows.webp" alt="obsidian-windows: The Windows fork of claude-obsidian." width="100%"></a></td></tr>
+<tr><td valign="top"><a href="https://github.com/theprodogy/TTsBot"><img src="assets/d/ttsbot.webp" alt="TTsBot, 1 stars: Free, self-hosted Discord text to speech." width="100%"></a></td></tr>
+</table>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,gradle,kotlin,rust,ts,js,nodejs,nextjs,react,powershell,mysql,linux,docker,cloudflare,git,idea&perline=8" alt="Tech stack" />
-</p>
+<sub>Code: <a href="https://github.com/theprodogy/ElWice">ElWice</a> &nbsp;·&nbsp; <a href="https://github.com/theprodogy/obsidian-windows">obsidian-windows</a> &nbsp;·&nbsp; <a href="https://github.com/theprodogy/TTsBot">TTsBot</a></sub>
 
-### Activity
+<br>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=theprodogy&hide_border=true&theme=tokyonight&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub streak" />
-</p>
-
-<div align="center">
-
-**More at [revsies.dev](https://revsies.dev)**
-
-</div>
+<sub>More at <a href="https://revsies.dev/">revsies.dev</a>.</sub>
